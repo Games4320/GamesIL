@@ -402,4 +402,36 @@ if ('serviceWorker' in navigator) {
                 console.log('SW registration failed: ', registrationError);
             });
     });
-} 
+}
+
+let command = '';
+
+document.addEventListener('keydown', (e) => {
+    command += e.key.toLowerCase();
+    if (command.endsWith('on')) {
+        const statusIcon = document.getElementById('status-icon');
+        const statusLabel = document.getElementById('status-label');
+
+        if (statusLabel.textContent === 'פעיל') {
+            statusIcon.className = 'fas fa-times-circle';
+            statusIcon.style.color = 'red';
+            statusLabel.textContent = 'כבוי';
+        }
+        command = ''; // Reset command
+    } else if (command.endsWith('off')) {
+        const statusIcon = document.getElementById('status-icon');
+        const statusLabel = document.getElementById('status-label');
+
+        if (statusLabel.textContent === 'כבוי') {
+            statusIcon.className = 'fas fa-check-circle';
+            statusIcon.style.color = '#28a745';
+            statusLabel.textContent = 'פעיל';
+        }
+        command = ''; // Reset command
+    }
+
+    // Optional: Reset command if it gets too long
+    if (command.length > 10) {
+        command = command.slice(-2);
+    }
+});

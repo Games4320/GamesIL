@@ -567,10 +567,9 @@ section {
 }
 
 .tag.manager { background: #55FFFF; }      /* מנהל - Aqua (\u00A7b) */
-.tag.assistant-admin { background: #55FF55; }  /* עוזר מנהל - Green (\u00A7a) */
-.tag.manger { background: #AA0000; }     /* מנגר - Dark Red (\u00A74) */
+.tag.assistant-admin { background: #00AAAA; }  /* עוזר מנהל - Dark Aqua (\u00A73) */
+.tag.manger { background: #00AA00; }     /* מנגר - Dark Green (\u00A72) */
 .tag.admin { background: #FF5555; }      /* אדמין - Red (\u00A7c) */
-.tag.head-builder { background: #FFAA00; } /* הד בילדר - Gold (\u00A76) */
 .tag.builder { background: #FFFF55; }    /* בילדר - Yellow (\u00A7e) */
 .tag.moderator { background: #00AA00; }  /* מוד - Dark Green (\u00A72) */
 .tag.helper { background: #5555FF; }     /* הלפר - Blue (\u00A79) */
